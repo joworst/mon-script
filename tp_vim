@@ -1,0 +1,28 @@
+#!/bin/bash
+
+read -p "entrer une note sur 20:" note 
+
+if [ "$note" -ge 16 ] && [ "$note" -le 20 ];then
+   echo "très bien"
+  
+elif [ "$note" -ge 14 ] && [ "$note" -lt 16 ];then
+	echo "bien"
+
+elif [ "$note" -ge 12 ] && [ "$note" -lt 14 ];then
+	echo "assez bien"
+
+elif [ "$note" -ge 10 ] && [ "$note" -lt 12 ];then
+	echo "passable"
+
+elif [ "$note" -lt 10 ];then 
+	echo "insuffisant"  
+
+else
+	echo "note invalide"
+fi 
+ 
+if [ "$note" -gt 20 ];then
+       echo "note invalide.Veillez entrer une note inferieur à 20"
+exit 1
+fi
+
